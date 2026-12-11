@@ -69,7 +69,7 @@ export default function Navbar() {
 
         <nav
           aria-label="Primary navigation"
-          className="hidden items-center gap-5 2xl:flex"
+          className="hidden items-center gap-6 xl:flex"
         >
           {links.map((link) => (
             <Link
@@ -85,7 +85,7 @@ export default function Navbar() {
 
         <Link
           href="/visit"
-          className="nav-cta hidden items-center gap-3 border border-[#D2B779]/70 px-5 py-3 text-[10px] uppercase tracking-[0.16em] text-[#FAF8F2] transition hover:bg-[#D2B779] hover:text-[#102018] 2xl:flex"
+          className="nav-cta hidden items-center gap-3 border border-[#D2B779]/70 px-5 py-3 text-[10px] uppercase tracking-[0.16em] text-[#FAF8F2] transition hover:bg-[#D2B779] hover:text-[#102018] xl:flex"
         >
           Find Your Way <ArrowUpRight size={14} />
         </Link>
@@ -96,7 +96,7 @@ export default function Navbar() {
           aria-label={open ? "Close navigation" : "Open navigation"}
           aria-expanded={open}
           aria-controls="muse-mobile-navigation"
-          className="relative z-[60] flex h-11 w-11 items-center justify-center rounded-full border border-[#D2B779]/35 text-[#FAF8F2] transition hover:border-[#D2B779] hover:bg-white/5 2xl:hidden"
+          className="relative z-[60] flex h-11 w-11 items-center justify-center rounded-full border border-[#D2B779]/35 text-[#FAF8F2] transition hover:border-[#D2B779] hover:bg-white/5 xl:hidden"
         >
           {open ? <X size={23} /> : <Menu size={23} />}
         </button>
@@ -113,7 +113,7 @@ export default function Navbar() {
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
               transition={{ duration: 0.2 }}
-              className="fixed inset-0 z-[45] cursor-default bg-[#020806]/70 backdrop-blur-[3px] 2xl:hidden"
+              className="fixed inset-0 z-[45] cursor-default bg-[#020806]/70 backdrop-blur-[3px] xl:hidden"
             />
 
             <motion.nav
@@ -125,7 +125,7 @@ export default function Navbar() {
               animate={{ x: 0 }}
               exit={{ x: "100%" }}
               transition={{ type: "spring", stiffness: 330, damping: 34 }}
-              className="fixed right-0 top-[74px] z-[55] flex h-[calc(100dvh-74px)] w-[min(88vw,420px)] flex-col overflow-y-auto border-l border-[#D2B779]/25 bg-[#0B1B14] px-7 pb-8 pt-8 shadow-[-24px_0_70px_rgba(0,0,0,.35)] sm:px-9 md:top-[92px] md:h-[calc(100dvh-92px)] 2xl:hidden"
+              className="fixed right-0 top-[74px] z-[55] flex h-[calc(100dvh-74px)] w-[min(88vw,420px)] flex-col overflow-y-auto border-l border-[#D2B779]/25 bg-[#0B1B14] px-7 pb-8 pt-8 shadow-[-24px_0_70px_rgba(0,0,0,.35)] sm:px-9 md:top-[92px] md:h-[calc(100dvh-92px)] xl:hidden"
             >
               <div className="mb-7 flex items-center justify-between border-b border-[#D2B779]/25 pb-5">
                 <div>
