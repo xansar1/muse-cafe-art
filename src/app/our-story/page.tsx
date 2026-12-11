@@ -1,5 +1,6 @@
 
 import type { Metadata } from "next";
+import Image from "next/image";
 import PageHero from "@/components/PageHero";
 import SectionHeading from "@/components/SectionHeading";
 
@@ -54,10 +55,14 @@ export default function OurStoryPage() {
             style={textureStyle}
           >
             <div className="absolute inset-5 border border-[#A99A7B]/40" />
-            <div className="absolute inset-0 flex items-center justify-center">
-              <span className="font-serif text-[130px] italic text-[#174C3C]/10">
-                M
-              </span>
+            <div className="absolute inset-0 flex items-center justify-center p-10 md:p-14">
+              <Image
+                src="/images/muse-floral-monogram.webp"
+                alt="MUSE Café & Art floral monogram"
+                width={620}
+                height={504}
+                className="h-full w-full object-contain drop-shadow-[0_12px_18px_rgba(23,76,60,.08)]"
+              />
             </div>
             <div className="absolute bottom-8 left-8 text-[9px] tracking-[.25em] text-[#75664C]">
               MUSE · CULTURE · CREATIVITY
