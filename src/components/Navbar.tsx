@@ -64,7 +64,14 @@ export default function Navbar() {
           aria-label="MUSE home"
           className="relative z-[60] flex flex-col leading-none text-[#FAF8F2]"
         >
-          <span className="flex h-[68px] w-[92px] items-center justify-center overflow-hidden rounded-[24px] bg-[#F3EBDD] p-1.5 shadow-[0_4px_18px_rgba(0,0,0,.18)] md:h-[78px] md:w-[104px]">
+          <span
+            className="flex h-[72px] w-[96px] items-center justify-center overflow-hidden rounded-[20px] border p-2 md:h-[80px] md:w-[108px]"
+            style={{
+              backgroundColor: "#F3EBDD",
+              borderColor: "rgba(210, 183, 121, 0.75)",
+              boxShadow: "0 8px 26px rgba(0, 0, 0, 0.38), 0 0 0 4px rgba(243, 235, 221, 0.08)",
+            }}
+          >
             <Image
               src="/images/muse-floral-monogram.webp"
               alt="MUSE Café & Art floral monogram"
